@@ -5,7 +5,7 @@ I build business applications and workflows with Power Apps, Power Automate, Dat
 | Project | Workflow | Explore |
 | --- | --- | --- |
 | **Invoice Processing** | Incoming invoice → AI Builder extraction → project allocation → Excel export | [Case study and runnable demo](projects/invoice-processing.md) |
-| **Laboratory Operations** | Inquiry and order records → risk assessment, offer generation, agreements and attachments | [Case study and runnable demo](projects/laboratory-operations.md) |
+| **XYZ Laboratory Operations** | Inquiry and order records → risk assessment, offer generation, agreements and attachments | [Case study and demo download](projects/laboratory-operations.md) |
 | **Document Workflow** | Submission and attachments → generated PDF → signed document upload | [Case study](projects/document-workflow.md) |
 | **Employee Requests** | Employee request → reminders and calendars → attendance reports and month end | [Case study](projects/employee-requests.md) |
 

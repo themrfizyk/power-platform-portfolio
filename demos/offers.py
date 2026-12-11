@@ -33,7 +33,7 @@ def build_offer(inquiry, output_dir):
 
     customer = markdown_text(inquiry["customer"])
     lines = [
-        f"# Sample offer for {reference}", "", f"Prepared for {customer}.", "",
+        f"# XYZ Laboratory sample offer for {reference}", "", f"Prepared for {customer}.", "",
         "| Service | Quantity | Unit price (PLN) | Total (PLN) |",
         "| --- | ---: | ---: | ---: |",
     ]

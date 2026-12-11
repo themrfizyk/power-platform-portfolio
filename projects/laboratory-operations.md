@@ -1,24 +1,32 @@
-# Laboratory operations
+# XYZ Laboratory Operations
 
-Laboratory sales work brings together inquiry and order records, risk assessments, offers, agreements and supporting files.
+A laboratory sales team needs to keep inquiries, orders, risks, offers, agreements and supporting files connected throughout the process.
 
 ## Power Platform application
 
-The exported solution contains a Canvas app, 22 table components and 15 flows. Dataverse holds business records. The flows include inquiry creation from an order, risk assessment, attachment and agreement uploads, Word-based offer generation, an offer dispatch operation and an Excel export. The document operations use SharePoint and the dispatch operation references Outlook.
+The reviewed solution export, version 1.0.1.5, includes a Canvas app, 27 Dataverse table components and 16 Power Automate flows. The app covers inquiry creation from orders, risk assessment, offer version history, and attachment and agreement handling. Flows use SharePoint for files, Word Online for offer documents, Excel Online for risk assessment export and Outlook for offer or agreement dispatch.
 
 ```mermaid
 flowchart LR
-    App["Canvas app"] --> Data["Dataverse records"]
+    App["Canvas app"] --> Data["Dataverse inquiries and orders"]
     App --> Flow["Power Automate"]
-    Flow --> Risk["Risk assessment"]
-    Risk --> Data
-    Flow --> Docs["SharePoint files"]
+    Data --> History["Offer version history"]
+    Flow --> Risk["Risk assessment and Excel export"]
+    Flow --> Docs["SharePoint documents and agreements"]
     Flow --> Offer["Word offer generation"]
-    Flow --> Export["Excel export"]
+    Offer --> Dispatch["Offer or agreement dispatch"]
 ```
 
-## Offline demonstration
+The solution inventory and workflow definitions were inspected statically. The downloadable portfolio example uses fictional data and runs offline.
 
-Run `python demos/offers.py` from the repository root. The synthetic inquiry becomes an itemized Markdown offer in `out/`. The demo calculates line totals and the grand total using decimal arithmetic. It fingerprints the normalized input so an identical rerun returns the same file. A change to quantities or prices produces a new file.
+## Download and run the XYZ demo
 
-The demo generates a local Markdown document. The export’s Word template and email dispatch remain part of the application described above.
+[Download the XYZ Laboratory demo ZIP](../demos/xyz-laboratory-demo.zip), extract it and run this command from the extracted directory with Python 3.11 or newer:
+
+```sh
+python demos/offers.py
+```
+
+The demo reads a fictional inquiry, validates quantities and unit prices, and writes an itemized Markdown offer under `out/`. The sample totals **645.00 PLN**. An identical rerun returns the same file. A change to a quantity or price produces a different file.
+
+The ZIP includes the Python demo, the synthetic inquiry, instructions and a sample result. It requires the Python standard library and runs without a Power Platform account.
