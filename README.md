@@ -1,6 +1,18 @@
 # Power Platform portfolio
 
-I build business applications and workflows with Power Apps, Power Automate, Dataverse and SharePoint. These four projects cover invoice capture, laboratory sales operations, document circulation and employee requests.
+I am a Microsoft Power Platform engineer and consultant working on application design, enterprise integrations and technical delivery. My current financial-services work covers Power Pages, Dataverse, customer search and insurance-offer workflows. Earlier engagements include application development, automation, reporting, workshops and operational support.
+
+## Explore the portfolio
+
+- [Banking and insurance portal](projects/banking-insurance-portal.md) · Power Pages, Dataverse, REST and telemetry
+- [Project index](projects/README.md) · five case studies and two runnable examples
+- [Skills and technology](skills/skills-matrix.md) · capability, project context and verification limits
+- [Architecture](architecture/README.md) · links to the solution diagrams
+- [Engineering practices](engineering/README.md) · ALM, testing, security and AI-assisted development
+- [Professional references](recommendations/README.md) · anonymized themes
+- [Contact via LinkedIn](https://www.linkedin.com/in/sebastian-%C5%82azik-074727170/)
+
+## Demos and case studies
 
 | Project | Workflow | Explore |
 | --- | --- | --- |
