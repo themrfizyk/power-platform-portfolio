@@ -1,0 +1,8 @@
+{
+  "reference": "INQ-DEMO-014",
+  "customer": "Example Earthworks Ltd",
+  "items": [
+    {"service": "Soil classification", "quantity": 3, "unit_price": "125.00"},
+    {"service": "Moisture content test", "quantity": 6, "unit_price": "45.00"}
+  ]
+}

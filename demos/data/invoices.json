@@ -1,0 +1,23 @@
+[
+  {
+    "invoice_number": "INV-DEMO-001",
+    "supplier": "Example Materials Ltd",
+    "project_code": "DEMO-SITE-01",
+    "total": "1250.50",
+    "currency": "PLN"
+  },
+  {
+    "invoice_number": "INV-DEMO-002",
+    "supplier": "Sample Logistics Ltd",
+    "project_code": "",
+    "total": "87.20",
+    "currency": "PLN"
+  },
+  {
+    "invoice_number": "INV-DEMO-003",
+    "supplier": "Fictional Equipment Ltd",
+    "project_code": "DEMO-SITE-02",
+    "total": "8B.20",
+    "currency": "PLN"
+  }
+]
